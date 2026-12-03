@@ -1,0 +1,16 @@
+Enhanced LootBags for Sunrise
+Copyright (C) 2026 Joeypc6 (Sunrise port)
+
+A port of Enhanced LootBags to Sunrise (Minecraft Java Edition 26.3 in Rust):
+  Original: https://github.com/GTNewHorizons/EnhancedLootBags (1.7.10, commit c51008127dfe6cf1865800bb4528f73aba0bd179)
+  Copyright 2016 Stefan 'Namikon' Thomanek <sthomanek at gmail dot com>, and the GTNewHorizons contributors.
+
+The code is a rewrite in Rust against Sunrise's mod API, following the original's behaviour; the texture
+(lootbag_generic.png), the GUI art (lootbaggui.png, nei.png), the sound (lootbag.ogg) and the language files are
+the original mod's.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
+version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License (LICENSE)
+for more details.

@@ -1,0 +1,9 @@
+{
+  "lootbag_open": {
+    "category": "master",
+    "sounds": [
+      "enhancedlootbags:lootbag"
+    ],
+    "subtitle": "enhancedlootbags.subtitle.lootbag_open"
+  }
+}

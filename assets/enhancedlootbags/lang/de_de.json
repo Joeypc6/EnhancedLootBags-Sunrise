@@ -1,0 +1,10 @@
+{
+  "enhancedlootbags.string.lootbag_templatename": "Beutetasche (%s)",
+  "enhancedlootbags.string.default": "Standard",
+  "enhancedlootbags.string.try_again": "Das hat nicht geklappt. Versuche es noch einmal!",
+  "enhancedlootbags.string.sorry_damaged": "Diese Beutetasche scheint besch�digt zu sein, tut uns leid",
+  "itemGroup.ELBTab": "Enhanced LootBags",
+  "item.enhancedlootbags.lootbag": "Beutesack",
+  "enhancedlootbags.subtitle.lootbag_open": "Beutesack wird geöffnet",
+  "itemGroup.enhancedlootbags.elbtab": "Enhanced LootBags"
+}

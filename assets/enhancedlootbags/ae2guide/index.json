@@ -1,0 +1,29 @@
+{
+  "items": {
+    "enhancedlootbags:lootbag": "lootbag.md"
+  },
+  "titles": {
+    "lootbag.md": "Loot Bag",
+    "loot_groups.md": "Loot Groups"
+  },
+  "parents": {
+    "loot_groups.md": "lootbag.md"
+  },
+  "positions": {
+    "lootbag.md": "0",
+    "loot_groups.md": "10"
+  },
+  "icons": {
+    "lootbag.md": "enhancedlootbags:lootbag",
+    "loot_groups.md": "enhancedlootbags:lootbag"
+  },
+  "categories": {},
+  "titles_de_de": {
+    "lootbag.md": "Beutesack",
+    "loot_groups.md": "Beutegruppen"
+  },
+  "titles_es_es": {
+    "lootbag.md": "Bolsa de botín",
+    "loot_groups.md": "Grupos de botín"
+  }
+}

@@ -1,0 +1,10 @@
+[package]
+name = "mod-enhancedlootbags"
+version = "1.3.5"
+edition = "2024"
+
+[dependencies]
+# The pinned SDK's API crate (`cargo sunrise-mod` fetches it into .sunrise/sdk/).
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }
+# Built into this SDK. The runtime can still disable the JEI mod.
+jei = { path = ".sunrise/sdk/api/builtin/jei" }
