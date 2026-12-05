@@ -10,9 +10,10 @@ The mod has no blocks, machines, crafting recipes or world generation.
 
 - **In game, earlier build:** a scripted run on 2026-11-29 (28 of 28 checks, and screenshots) on Sunrise `54595dff31`.
   It predates the move of the loot group into custom data and the update to Sunrise Dev 814d486.
-- **Unit test:** the 28 unit tests, last run on the Sunrise 814d486 candidate.
-- **No in-game run of the current source is recorded**, and no build record exists for the published revision's
-  built-in JEI code. A row marked Same rests on the evidence named, not on a test of today's code.
+  `tests/ingame.sh` is that script.
+- **Unit test:** the 28 unit tests, run on the current source for Sunrise Dev 814d486.
+- **No in-game run of the current source is recorded.** It passes the build and release checks, but a row marked
+  Same rests on the evidence named, not on a game test of today's code.
 
 | Area | Feature | Status | Evidence or difference |
 |---|---|---|---|

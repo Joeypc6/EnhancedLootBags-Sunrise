@@ -1,0 +1,42 @@
+summary = "Loot bags filled from a config file: loot groups, weights, trash groups, Fortune bags and per-player limits."
+description = """
+Loot bags for quests and servers. Right-click a bag to open it: its loot group decides what drops.
+
+A port of [Enhanced LootBags](https://github.com/GTNewHorizons/EnhancedLootBags) (Namikon, GT: New Horizons; GPL-3.0) to [Sunrise](https://playsunrise.net) (Minecraft Java 26.3). The code is a Rust rewrite of the 1.7.10 original; the texture, GUI art, sound and language files are the original mod's. See `LICENSE` and `NOTICE`.
+
+What it does:
+
+- One item, `enhancedlootbags:lootbag`, one bag per loot group (`LootGroup` in its custom data, the original's metadata), named `LootBag (<group>)` in the group's rarity colour.
+- Loot groups in `config/EnhancedLootBags/LootBags.xml`, in the original's own format: GT: New Horizons' file is read in that format; its drops from other mods need name mappings, or SkipUnknownItems=true to leave them out. Weighted drops, item groups that drop together, random amounts, NBT, and drops each player can only get a few times.
+- Trash groups mixed into a group's loot; Fortune I and II bags cut the trash by a third each, Fortune III removes it.
+- 1.7.10 item names and NBT are translated to 26.3 (vanilla's Flattening, potions, spawn eggs, names, lore, enchantments); other mods' names map in `ItemNames.txt`.
+- Creative players sneak-click a bag to see its whole loot list with each drop's chances.
+- `/lootbags` (`/lbag`) for operators: `reload` (sent to every player at once), `addloot`, `addinventory`, `addgroup`.
+- Built-in JEI, when enabled, shows a LootBag page per group (the original's NEI page). Optional GuideME provides the W guide and `/enhancedlootbags` commands menu.
+
+Differences from the original:
+
+- The bag's group is kept in its custom data, not metadata (26.3 has none): `/give @s enhancedlootbags:lootbag[custom_data={LootGroup:5}]`. See `GTNH-COMPAT.md`.
+- A group's own icon (`LootbagIcon`) comes from a resource pack's item model, through the `enhancedlootbags:icon` select property.
+"""
+authors = ["Sunrise port: Joeypc6", "Namikon", "GTNewHorizons"]
+homepage = "https://github.com/Joeypc6/EnhancedLootBags-Sunrise"
+issues = "https://github.com/Joeypc6/EnhancedLootBags-Sunrise/issues"
+categories = ["utility"]
+
+[[screenshots]]
+path = "page/1-loot-list.jpg"
+caption = "A creative player's loot list (sneak and use a bag): every drop of the group, with its drop information on hover."
+
+[[screenshots]]
+path = "page/2-creative-tab.jpg"
+caption = "The Enhanced LootBags creative tab: a bag of each loot group and its Fortune III bag."
+
+
+[[screenshots]]
+path = "page/3-bag-tooltip.jpg"
+caption = "A bag of the sample group: its name in the group's rarity colour and the hint that Fortune would cut its trash."
+
+[[screenshots]]
+path = "page/4-fortune-tooltip.jpg"
+caption = "A Fortune III bag: no trash at all."
